@@ -8,5 +8,5 @@
     "$ref": "https://lancer-job-board.local/schemas/base-core-major-facility.schema.json"
   },
   "minItems": 9,
-  "maxItems": 9
+  "maxItems": 12
 }
